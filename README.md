@@ -1,3 +1,5 @@
+
+
 # cppjieba-py
 
 cppjieba-py 是 [cppjieba](https://github.com/yanyiwu/cppjieba)的 Python 封装。
@@ -40,6 +42,7 @@ print(", ".join(seg_list))
 
 	```
 	$ git clone --recursive https://github.com/fantasy/cppjieba-py
+	$ python -m pip install pybind11
 	$ python setup.py build 
 	$ python setup.py install 
 	```
